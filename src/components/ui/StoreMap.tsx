@@ -111,7 +111,7 @@ export default function StoreMap({
     };
   }, [zoom, onlyMain]);
   return (
-    <div className={`relative ${className ?? "h-full w-full"}`}>
+    <div className={`relative isolate z-0 ${className ?? "h-full w-full"}`}>
       <div
         ref={el}
         className="h-full w-full"
@@ -132,7 +132,7 @@ export default function StoreMap({
         href={BRAND.mapsUrl}
         target="_blank"
         rel="noopener noreferrer"
-        className="absolute bottom-7 right-3 z-[500] rounded-full bg-black px-4 py-3 text-sm font-bold text-white shadow-lg"
+        className="absolute top-3 right-3 z-[500] rounded-full bg-black px-4 py-3 text-sm font-bold text-white shadow-lg"
       >
         Ouvrir Google Maps
       </a>

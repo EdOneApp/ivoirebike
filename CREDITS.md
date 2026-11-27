@@ -1,0 +1,89 @@
+# Crédits photos (Unsplash — licence https://unsplash.com/license, usage commercial autorisé)
+
+- https://images.unsplash.com/photo-1494030575520-dd03dd6aeb04
+- https://images.unsplash.com/photo-1503434396599-58ba8a18d932
+- https://images.unsplash.com/photo-1517258307935-9764dad5d7de
+- https://images.unsplash.com/photo-1519750292352-c9fc17322ed7
+- https://images.unsplash.com/photo-1525013066836-c6090f0ad9d8
+- https://images.unsplash.com/photo-1534637950656-9e6753b6da6b
+- https://images.unsplash.com/photo-1538895490524-0ded232a96d8
+- https://images.unsplash.com/photo-1542550546-88afdd84b64f
+- https://images.unsplash.com/photo-1545284662-c3dda8bd045d
+- https://images.unsplash.com/photo-1552306062-29a5560e1c31
+- https://images.unsplash.com/photo-1554223789-df81106a45ed
+- https://images.unsplash.com/photo-1558899412-db4a281fa0ed
+- https://images.unsplash.com/photo-1558981000-f294a6ed32b2
+- https://images.unsplash.com/photo-1558981033-0f0309284409
+- https://images.unsplash.com/photo-1558981403-c5f9899a28bc
+- https://images.unsplash.com/photo-1558981806-ec527fa84c39
+- https://images.unsplash.com/photo-1559172640-943ecd40846b
+- https://images.unsplash.com/photo-1559289431-9f12ee08f8b6
+- https://images.unsplash.com/photo-1559913516-d47b38fab290
+- https://images.unsplash.com/photo-1568772585407-9361f9bf3a87
+- https://images.unsplash.com/photo-1568772585432-0bcd9add44f5
+- https://images.unsplash.com/photo-1571819507488-0e1dfe7cc22d
+- https://images.unsplash.com/photo-1578474005126-89909099fed6
+- https://images.unsplash.com/photo-1578552135865-25123ccd1fd4
+- https://images.unsplash.com/photo-1581858544302-c40e2254ff87
+- https://images.unsplash.com/photo-1582092722992-b2f960bafbfb
+- https://images.unsplash.com/photo-1582621883960-62079c316302
+- https://images.unsplash.com/photo-1587999425512-baed8cbc852d
+- https://images.unsplash.com/photo-1588627541420-fce3f661b779
+- https://images.unsplash.com/photo-1588756681780-9d5859fc2ca0
+- https://images.unsplash.com/photo-1589635076932-d3e65ddbb7f6
+- https://images.unsplash.com/photo-1590506995460-d0d9892b54da
+- https://images.unsplash.com/photo-1591637333184-19aa84b3e01f
+- https://images.unsplash.com/photo-1596687760372-4c0d266059a7
+- https://images.unsplash.com/photo-1597755269789-89407cf1a199
+- https://images.unsplash.com/photo-1604260324056-45f7c778754a
+- https://images.unsplash.com/photo-1605669164963-491b2ddc050b
+- https://images.unsplash.com/photo-1605669226801-86285dacf048
+- https://images.unsplash.com/photo-1606927131353-c0ad17d60b56
+- https://images.unsplash.com/photo-1609202748711-feef2cdc7da3
+- https://images.unsplash.com/photo-1609630875171-b1321377ee65
+- https://images.unsplash.com/photo-1610643120476-b458f324527c
+- https://images.unsplash.com/photo-1611004061243-b8cd8c3fc7ba
+- https://images.unsplash.com/photo-1615812595024-43ac7a9c0586
+- https://images.unsplash.com/photo-1623038868323-7d39ec58eefe
+- https://images.unsplash.com/photo-1623079478319-945f25f0a97b
+- https://images.unsplash.com/photo-1623220988124-bcd1bad9a408
+- https://images.unsplash.com/photo-1627407811811-56b02ac2493f
+- https://images.unsplash.com/photo-1627530980937-b8721b91506a
+- https://images.unsplash.com/photo-1628035514544-ebd32b766089
+- https://images.unsplash.com/photo-1630949821332-3beae5adc9e2
+- https://images.unsplash.com/photo-1634015190736-3cecd58f89fe
+- https://images.unsplash.com/photo-1636761358757-0a616eb9e17e
+- https://images.unsplash.com/photo-1636761358954-cebc0e5dfebb
+- https://images.unsplash.com/photo-1636989098361-c5dfcf3acdde
+- https://images.unsplash.com/photo-1648204834832-78e68052c04f
+- https://images.unsplash.com/photo-1648770664367-54d43741edf1
+- https://images.unsplash.com/photo-1653725565489-dfddc2b4cbf0
+- https://images.unsplash.com/photo-1673764845261-3b92371ce8be
+- https://images.unsplash.com/photo-1674006597225-26515c7f9ffc
+- https://images.unsplash.com/photo-1683192001282-b724448ce200
+- https://images.unsplash.com/photo-1683192001283-8a06e60c3226
+- https://images.unsplash.com/photo-1687265769434-6930a0dc08ef
+- https://images.unsplash.com/photo-1720401110107-bc052557f613
+- https://images.unsplash.com/photo-1761747439833-9ab9e385dfc5
+- https://images.unsplash.com/photo-1769537754949-65dcaa720995
+- https://images.unsplash.com/photo-1769539228472-2fc9eea190e8
+- https://images.unsplash.com/photo-1770484010007-0e79924fd28f
+- https://images.unsplash.com/photo-1770923898127-e3aa65026ac2
+- https://images.unsplash.com/photo-1770923898142-cffac04c2691
+- https://images.unsplash.com/photo-1773940792916-064b65e9e58e
+- https://images.unsplash.com/photo-1773940792920-b34756b12410
+- https://images.unsplash.com/photo-1783376751842-bbca196195c5
+- https://images.unsplash.com/photo-1785615170406-fba3182ee783
+- https://images.unsplash.com/photo-1787852984663-21e38ad3f247
+- https://images.unsplash.com/photo-1795767554187-7b632b932ea8
+
+# Vidéos (Pexels — licence https://www.pexels.com/license/, usage commercial autorisé)
+
+- https://www.pexels.com/video/person-riding-a-motorcycle-on-roads-4606791/
+- https://www.pexels.com/video/bike-motorbike-triumph-broll-3936775/
+- https://www.pexels.com/video/a-person-in-a-leather-jacket-riding-a-motorbike-4922672/
+- https://www.pexels.com/video/man-walking-towards-his-big-bike-9606662/
+- https://www.pexels.com/video/bikers-doing-stunts-on-the-street-9606708/
+
+# Fonds de carte : © OpenStreetMap contributors, © CARTO
+# Polices : Montserrat, Unbounded, JetBrains Mono (Google Fonts, SIL Open Font License)

@@ -1,37 +1,60 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
+import { Montserrat, Unbounded, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-import "leaflet/dist/leaflet.css";
-import Chrome from "@/components/Chrome";
+import SmoothScroll from "@/components/layout/SmoothScroll";
+import Cursor from "@/components/layout/Cursor";
+import Loader from "@/components/layout/Loader";
+import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
+import WhatsAppFloat from "@/components/layout/WhatsAppFloat";
+import QuoteDrawer from "@/components/layout/QuoteDrawer";
+
+const montserrat = Montserrat({ subsets: ["latin"], variable: "--font-montserrat", display: "swap" });
+const unbounded = Unbounded({ subsets: ["latin"], variable: "--font-unbounded", display: "swap" });
+const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap" });
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://ivoirebike.myoctogone.com"),
   title: {
-    default: "Ivoire Bike — La liberté a du caractère",
-    template: "%s | Ivoire Bike",
+    default: "Ivoire Bike — Motos, équipements & atelier à Abidjan",
+    template: "%s · Ivoire Bike",
   },
   description:
-    "Découvrez l’univers Ivoire Bike à Abidjan : motos, équipements et proposition de services atelier. Catalogue illustratif, conseils et contact WhatsApp.",
+    "Ivoire Bike : vente de motos neuves pour hommes et femmes (sportives, roadsters, scooters, trails, customs), équipements motards, réparation en atelier et à domicile, entretien. Abidjan, Côte d'Ivoire.",
+  keywords: ["moto Abidjan", "vente moto Côte d'Ivoire", "scooter Abidjan", "casque moto", "réparation moto domicile", "entretien moto", "Ivoire Bike"],
   openGraph: {
-    title: "Ivoire Bike — La liberté a du caractère",
-    description:
-      "Motos. Équipements. Atelier. Entrez dans l’univers Ivoire Bike à Abidjan.",
-    locale: "fr_CI",
     type: "website",
-    images: [{ url: "/images/og-ivoirebike.webp", width: 1200, height: 630 }],
+    locale: "fr_CI",
+    siteName: "Ivoire Bike",
   },
-  twitter: { card: "summary_large_image" },
 };
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+
+export const viewport: Viewport = {
+  themeColor: "#070707",
+};
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "MotorcycleDealer",
+    name: "Ivoire Bike",
+    telephone: "+2250160700000",
+    address: { "@type": "PostalAddress", addressLocality: "Abidjan", addressCountry: "CI" },
+    geo: { "@type": "GeoCoordinates", latitude: 5.3874, longitude: -3.9996 },
+  };
   return (
-    <html lang="fr">
-      <body>
-        <noscript>
-          <style>{".liquid-loader{display:none}"}</style>
-        </noscript>
-        <Chrome>{children}</Chrome>
+    <html lang="fr" className={`${montserrat.variable} ${unbounded.variable} ${mono.variable}`}>
+      <body className="grain">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <SmoothScroll />
+        <Loader />
+        <Cursor />
+        <Navbar />
+        <div className="relative z-30 bg-black px-4 py-2 text-center text-xs text-white/70">Concept de prospection · Catalogue, prix, avis, chiffres et implantations secondaires illustratifs · À confirmer avec Ivoire Bike</div>
+        <main>{children}</main>
+        <Footer />
+        <WhatsAppFloat />
+        <QuoteDrawer />
       </body>
     </html>
   );

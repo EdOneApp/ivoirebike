@@ -1,15 +1,28 @@
-import Catalog from "@/components/Catalog";
-import { Heading } from "@/components/ui";
-export const metadata = { title: "Équipements" };
-export default function Page() {
+import type { Metadata } from "next";
+import { Suspense } from "react";
+import PageHeader from "@/components/ui/PageHeader";
+import CatalogBrowser from "@/components/catalog/CatalogBrowser";
+import { video } from "@/lib/media";
+
+export const metadata: Metadata = {
+  title: "Équipements motards",
+  description: "Casques homologués, blousons, gants, bottes et accessoires moto pour hommes et femmes chez Ivoire Bike.",
+};
+
+export default function GearPage() {
   return (
     <>
-      <Heading
-        eyebrow="L’équipement"
-        title="Prêt pour la route."
-        text="Casque, gants, veste et bottines : le confort et la protection font partie du voyage. Illustrations de gammes à confirmer."
+      <PageHeader
+        eyebrow="Équipements"
+        title="Équipé pour"
+        accent="l'asphalte"
+        text="Casques ECE 22.06, blousons ventilés, gants, bottes et accessoires sélectionnés pour le climat ivoirien."
+        image="photo-1611004061243-b8cd8c3fc7ba"
+        videoSrc={video("leather")}
       />
-      <Catalog type="equipement" />
+      <Suspense>
+        <CatalogBrowser kind="equipement" />
+      </Suspense>
     </>
   );
 }

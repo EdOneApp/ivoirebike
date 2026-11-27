@@ -1,27 +1,66 @@
-# Ivoire Bike
+# Ivoire Bike — site vitrine immersif (Next.js)
 
-Proposition de site immersif pour une entreprise ivoirienne de vente de motos. Next.js 16, React 19, TypeScript, Three.js, Leaflet, export statique et GitHub Pages.
+Site complet pour Ivoire Bike, vendeur de motos à Abidjan : catalogue motos homme / femme, équipements, fiches produit, catégories, atelier (réparation en magasin et à domicile), formules d'entretien, carte des points de vente et contact WhatsApp.
 
-## Expérience
+## Démarrer
 
-- Identité rouge, noir et blanc, logo fourni restauré en SVG.
-- Vraie moto détourée dans l’ouverture et dans un décor 3D au défilement. Ce n’est pas un scan 3D de moto : la photo reste intacte, l’environnement et la caméra apportent le relief.
-- Loader cascade plein écran avec filets d’eau, gouttes et embruns, à l’entrée et sur les liens internes ; parallaxe, relief au survol, révélations et respect de prefers-reduced-motion.
-- 16 motos et 13 équipements présentés comme une sélection illustrative, filtres par style et recherche, 29 fiches détaillées, comparaison de 3 produits et sélection locale.
-- Atelier, entretien, proposition de service à domicile, guides, carte OpenStreetMap sur le point GPS transmis, formulaires préparant WhatsApp.
-- Kit motion : PNG détourés, affiche TikTok, GIF et MP4 originaux.
+```bash
+npm install
+npm run dev          # http://localhost:3000
+npm run build && npm start   # version production
+```
 
-## Installation
+Node 20 ou plus récent.
 
-npm ci
-npm run dev
-npm test
+### Rapatrier les photos et vidéos en local (recommandé avant la mise en ligne)
+
+Par défaut, les photos sont chargées depuis Unsplash et les vidéos depuis Pexels.
+Pour tout héberger avec le site :
+
+```bash
+npm run media:download            # ~80 fichiers dans public/media/photos et public/media/videos
+echo "NEXT_PUBLIC_LOCAL_MEDIA=1" > .env.local
 npm run build
+```
 
-Le dossier out est déployé automatiquement depuis main. Domaine : https://ivoirebike.myoctogone.com/
+## Stack
 
-## Limites commerciales
+- Next.js 15 (App Router, SSG), React 19, TypeScript, Tailwind CSS 4
+- Three.js / React Three Fiber / Drei / Postprocessing : roue de moto 3D procédurale avec traînées lumineuses, sol réfléchissant et bloom (accueil) ; emblème 3D extrudé depuis le logo SVG
+- GSAP + ScrollTrigger : vidéo qui s'ouvre au scroll, rail horizontal épinglé des catégories
+- Lenis : défilement fluide
+- Framer Motion : loader « compte-tours », transitions de page en rideau, textes révélés, cartes 3D avec reflet, curseur personnalisé, menu plein écran
+- Leaflet + tuiles CARTO dark : carte des points de vente
+- Zustand : sélection / devis envoyé sur WhatsApp, favoris (persistés)
 
-Concept de prospection, pas un inventaire réel ou un site officiel approuvé. Aucun prix, stock ou délai inventé. Aucun paiement, compte client, réservation ferme ou backend. Modèles et services à valider par Ivoire Bike. Téléphone fourni : +225 01 60 70 00 00. Un seul point GPS fourni : 5.3874,-3.9996.
+## Structure
 
-Les crédits et prompts sont dans docs/media.md et docs/catalogue-photo-sources.json. Les images générées ne sont pas des photos du magasin ou de vrais clients. Les images de motos réelles ne supposent pas une affiliation avec leurs fabricants.
+```
+src/app                 pages (accueil, catalogue, catalogue/[slug], equipements, categories, services, points-de-vente, contact)
+src/components/home     sections de l'accueil
+src/components/three    scènes 3D
+src/components/catalog  cartes produit, filtres, fiche produit, points de vente
+src/lib/data.ts         TOUT le contenu : produits, prix, catégories, services, formules, magasins, avis
+src/lib/media.ts        photos et vidéos
+public/brand            logos SVG
+public/media/gen        visuels générés (fonds, textures)
+public/media/motion     animations (logo, speed lines, roue)
+brand-kit/              pack de marque : logos HD (SVG + PNG 4K), vidéos/GIF motion design, visuels
+```
+
+## À valider avec Ivoire Bike
+
+- **Catalogue** : les modèles, prix et fiches techniques sont des données de démonstration réalistes. Remplacez-les dans `src/lib/data.ts` par le stock réel et leurs vraies photos.
+- **Points de vente** : le showroom principal correspond à l'adresse Google Maps fournie (5.3874, -3.9996). Les 4 autres points (Yopougon, Marcory, Abobo, Bingerville) sont des emplacements d'exemple.
+- **Avis clients** et chiffres clés (2 500 motards, 98 %…) : exemples à remplacer.
+- E-mail `contact@ivoirebike.ci` : à confirmer.
+
+## Logo
+
+Le logo a été redessiné en vectoriel à partir de l'original (même dessin, mêmes couleurs : rouge `#E10600` et noir `#0B0B0B`) :
+silhouette vectorisée, traînées rouges redessinées, textes recomposés en Montserrat. Déclinaisons dans `brand-kit/logos` :
+couleur, blanc (fond sombre), monochromes, icône seule, version horizontale. Chaque version existe en SVG et en PNG 4000 px.
+
+## Crédits
+
+Voir `CREDITS.md` : photos Unsplash et vidéos Pexels, toutes sous licence autorisant l'usage commercial sans attribution obligatoire.

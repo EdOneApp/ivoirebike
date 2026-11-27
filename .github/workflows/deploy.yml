@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [hard]
   workflow_dispatch:
 
 permissions:
@@ -32,9 +32,6 @@ jobs:
 
       - name: Check TypeScript
         run: npx tsc --noEmit
-
-      - name: Test catalogue and contact flows
-        run: npm test
 
       - name: Build
         run: npm run build

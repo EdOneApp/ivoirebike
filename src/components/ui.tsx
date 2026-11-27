@@ -63,7 +63,10 @@ export function Card({ product: p }: { product: Product }) {
     <Link className="product-card" href={`/produits/${p.slug}/`}>
       <div className="product-picture">
         <span className="product-tag">{p.tag}</span>
-        <Picture name={p.image} alt={`${p.name} — illustration du concept`} />
+        <Picture
+          name={p.image}
+          alt={`${p.name} — ${p.visual === "photo" ? "photographie illustrative" : "illustration du concept"}`}
+        />
         <span className="card-circle">Voir</span>
       </div>
       <div className="product-meta">
@@ -83,7 +86,9 @@ export function Card({ product: p }: { product: Product }) {
   );
 }
 export function ProductGrid({
-  items = products.slice(0, 4),
+  items = products
+    .filter((p) => p.type === "moto" && p.visual === "photo")
+    .slice(0, 4),
 }: {
   items?: Product[];
 }) {

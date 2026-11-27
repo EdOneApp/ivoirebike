@@ -45,7 +45,11 @@ export default async function Page({
         <div className="product-intro">
           <span className="eyebrow">
             {p.tag} ·{" "}
-            {p.type === "moto" ? "Concept moto" : "Gamme illustrative"}
+            {p.visual === "photo"
+              ? "Photo · sélection illustrative"
+              : p.type === "moto"
+                ? "Concept moto"
+                : "Gamme illustrative"}
           </span>
           <h1>{p.name}</h1>
           <p>{p.intro}</p>

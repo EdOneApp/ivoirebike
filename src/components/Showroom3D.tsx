@@ -196,7 +196,7 @@ export default function Showroom3D() {
               2.45,
               narrow ? 12 + angle.current : 10 - p * 0.5 + angle.current,
             );
-            camera.lookAt(narrow ? 0.4 : 0, 1.9, 0);
+            camera.lookAt(0.5, 1.9, 0);
             renderer!.render(scene!, camera);
           };
           frame = requestAnimationFrame(render);
@@ -297,7 +297,7 @@ export default function Showroom3D() {
           <div className="view-buttons">
             <button
               onClick={() =>
-                (angle.current = Math.max(-1.5, angle.current - 0.5))
+                (angle.current = Math.max(-0.8, angle.current - 0.4))
               }
             >
               Rapprocher

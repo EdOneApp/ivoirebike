@@ -42,3 +42,6 @@ next-env.d.ts
 
 # Local source archive contains its own Git history; keep off the public repository.
 /_archive/
+
+# Original supplied music retained locally; web copy lives in public/audio.
+/moto.mp3

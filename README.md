@@ -7,7 +7,8 @@ Site complet pour Ivoire Bike, vendeur de motos à Abidjan : catalogue motos hom
 ```bash
 npm install
 npm run dev          # http://localhost:3000
-npm run build && npm start   # version production
+npm run build
+python3 -m http.server 8180 --directory out  # aperçu de l’export statique
 ```
 
 Node 20 ou plus récent.
@@ -64,3 +65,11 @@ couleur, blanc (fond sombre), monochromes, icône seule, version horizontale. Ch
 ## Crédits
 
 Voir `CREDITS.md` : photos Unsplash et vidéos Pexels, toutes sous licence autorisant l'usage commercial sans attribution obligatoire.
+
+## Déploiement courant
+
+Le code fourni a été importé sur la branche `hard` du dépôt EdOneApp/ivoirebike. GitHub Pages publie cette branche sur https://ivoirebike.myoctogone.com/. La précédente version reste sur `main`.
+
+La musique fournie `moto.mp3` est servie depuis `public/audio/moto.mp3`, en boucle au volume initial de 18 %. Lecture automatique tentée, puis reprise au premier geste utilisateur si le navigateur la bloque. Le contrôle sonore reste présent sur toutes les pages et mémorise l’arrêt volontaire.
+
+Les cartes de l’accueil, des points de vente et du contact utilisent Leaflet / OpenStreetMap sans clé API. Un lien Google Maps reste disponible ; le fond de carte nécessite une connexion Internet.
